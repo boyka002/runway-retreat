@@ -1,0 +1,10 @@
+{
+  "root": true,
+  "extends": ["next/core-web-vitals", "plugin:@next/next/recommended", "prettier"],
+  "rules": {
+    "@next/next/no-page-custom-font": "off",
+    "react/jsx-key": ["warn", { "checkFragmentShorthand": true }],
+    "no-console": ["warn", { "allow": ["warn", "error"] }]
+  }
+}
+
